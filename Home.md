@@ -1,4 +1,4 @@
-** Welcome to the negmas wiki!
+ # Welcome to the negmas wiki!
 
 This is a place to share information about using NegMAS platform in general and about ANAC SCM league in particular.
 
